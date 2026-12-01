@@ -1,0 +1,1 @@
+CommandLine IN ("*curl *", "*wget *") CommandLine IN ("*| sh*", "*|sh*", "*| bash*", "*|bash*")

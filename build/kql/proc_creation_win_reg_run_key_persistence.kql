@@ -1,0 +1,2 @@
+DeviceProcessEvents
+| where FolderPath endswith "\\reg.exe" and ProcessCommandLine contains " add " and ProcessCommandLine contains "\\Software\\Microsoft\\Windows\\CurrentVersion\\Run"

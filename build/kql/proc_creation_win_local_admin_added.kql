@@ -1,0 +1,2 @@
+DeviceProcessEvents
+| where (FolderPath endswith "\\net.exe" or FolderPath endswith "\\net1.exe") and (ProcessCommandLine contains "localgroup administrators" or ProcessCommandLine contains "localgroup administradores") and ProcessCommandLine contains "/add"

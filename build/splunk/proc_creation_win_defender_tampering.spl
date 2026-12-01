@@ -1,0 +1,1 @@
+CommandLine IN ("*Set-MpPreference*", "*Add-MpPreference*") CommandLine IN ("*DisableRealtimeMonitoring*", "*DisableIOAVProtection*", "*DisableScriptScanning*", "*DisableBehaviorMonitoring*", "*ExclusionPath*", "*ExclusionProcess*", "*ExclusionExtension*")

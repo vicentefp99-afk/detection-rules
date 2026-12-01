@@ -1,0 +1,2 @@
+DeviceProcessEvents
+| where FolderPath endswith "\\ntdsutil.exe" and (ProcessCommandLine contains "ifm" and ProcessCommandLine contains "create")

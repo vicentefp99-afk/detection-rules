@@ -1,0 +1,1 @@
+(CommandLine="*comsvcs*" CommandLine IN ("*MiniDump*", "*#24*", "*#+24*")) OR (CommandLine="* -ma *" CommandLine="*lsass*")

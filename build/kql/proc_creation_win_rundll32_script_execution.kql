@@ -1,0 +1,2 @@
+DeviceProcessEvents
+| where FolderPath endswith "\\rundll32.exe" and (ProcessCommandLine contains "javascript:" or ProcessCommandLine contains "vbscript:") and ProcessCommandLine contains "mshtml"
