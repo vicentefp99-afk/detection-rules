@@ -1,0 +1,17 @@
+match:
+  - Provider_Name: Service Control Manager
+    EventID: 7045
+    ServiceName: WinUpdateSvc
+    ImagePath: 'C:\Users\ana\AppData\Local\Temp\svc.exe'
+  - Provider_Name: Service Control Manager
+    EventID: 7045
+    ServiceName: BTOBTO
+    ImagePath: '%COMSPEC% /Q /c echo whoami ^> \\127.0.0.1\C$\__output 2^>^&1'
+nomatch:
+  - Provider_Name: Service Control Manager
+    EventID: 7045
+    ServiceName: VendorAgent
+    ImagePath: '"C:\Program Files\Vendor\agent.exe"'
+  - Provider_Name: Service Control Manager
+    EventID: 7036
+    ImagePath: 'C:\Users\ana\AppData\Local\Temp\svc.exe'

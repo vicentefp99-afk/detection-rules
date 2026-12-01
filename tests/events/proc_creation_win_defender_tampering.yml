@@ -1,0 +1,10 @@
+match:
+  - Image: 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe'
+    CommandLine: 'powershell -c Set-MpPreference -DisableRealtimeMonitoring $true'
+  - Image: 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe'
+    CommandLine: 'powershell Add-MpPreference -ExclusionPath C:\Users\Public'
+nomatch:
+  - Image: 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe'
+    CommandLine: 'powershell Get-MpPreference | Select-Object DisableRealtimeMonitoring'
+  - Image: 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe'
+    CommandLine: 'powershell Set-MpPreference -SignatureUpdateInterval 4'

@@ -1,0 +1,6 @@
+match:
+  - Image: 'C:\Windows\System32\ntdsutil.exe'
+    CommandLine: 'ntdsutil "ac i ntds" "ifm" "create full C:\Windows\Temp\x" q q'
+nomatch:
+  - Image: 'C:\Windows\System32\ntdsutil.exe'
+    CommandLine: 'ntdsutil "metadata cleanup" quit'

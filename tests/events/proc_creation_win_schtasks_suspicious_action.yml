@@ -1,0 +1,10 @@
+match:
+  - Image: 'C:\Windows\System32\schtasks.exe'
+    CommandLine: 'schtasks /create /sc minute /mo 30 /tn "OneDrive Sync" /tr "C:\Users\ana\AppData\Roaming\upd.exe"'
+  - Image: 'C:\Windows\System32\schtasks.exe'
+    CommandLine: 'schtasks /create /tn Updater /tr "powershell -w hidden -c iex(gc C:\ProgramData\a.txt)" /sc onlogon'
+nomatch:
+  - Image: 'C:\Windows\System32\schtasks.exe'
+    CommandLine: 'schtasks /query /tn "\Microsoft\Windows\Defrag\ScheduledDefrag"'
+  - Image: 'C:\Windows\System32\schtasks.exe'
+    CommandLine: 'schtasks /create /tn Backup /tr "C:\Program Files\Backup\backup.exe" /sc daily'

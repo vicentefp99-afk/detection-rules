@@ -1,0 +1,10 @@
+match:
+  - Image: 'C:\Windows\System32\net.exe'
+    CommandLine: 'net localgroup administrators svc_backup2 /add'
+  - Image: 'C:\Windows\System32\net1.exe'
+    CommandLine: 'net1 localgroup Administradores soporte /add'
+nomatch:
+  - Image: 'C:\Windows\System32\net.exe'
+    CommandLine: 'net localgroup administrators'
+  - Image: 'C:\Windows\System32\net.exe'
+    CommandLine: 'net user ana /domain'
